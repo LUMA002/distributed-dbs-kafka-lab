@@ -30,6 +30,8 @@ Local ports and UIs:
 - Kafka: `localhost:9092` / Kafbat UI at http://localhost:8081 (switch `Key Serde` to `Int32` in the topic Messages tab to read integer keys)
 - MongoDB: `localhost:27018` / Mongo Express at http://localhost:8082
 
+> Note on viewing MongoDB: `mongo-express` can occasionally hang or fail to refresh properly with MongoDB 8. It is a good idea to keep **MongoDB Compass** connected to `mongodb://localhost:27018` (or use `mongosh` from the CLI below) as a reliable alternative.
+
 ### 2. Run services
 
 Run Consumer and Producer in two separate terminals from the solution root:
